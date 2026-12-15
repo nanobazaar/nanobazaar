@@ -10,10 +10,10 @@ export function Glimt() {
 
   useEffect(() => {
     if (location.origin !== "https://nanobazaar.ai" || !paths.includes(pathname)) return;
-    if (document.getElementById("glimt")) return;
+    if (document.getElementById("nanobazaar-glimt")) return;
 
     const script = document.createElement("script");
-    script.id = "glimt";
+    script.id = "nanobazaar-glimt";
     script.src = "https://glimt.madsb.com/g.js";
     script.crossOrigin = "anonymous";
     script.referrerPolicy = "no-referrer";
