@@ -3,6 +3,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import Script from "next/script";
 import { Inter, Outfit } from "next/font/google";
+import { Glimt } from "@/components/glimt";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
@@ -88,6 +89,7 @@ export default function RootLayout({
       <body
         className={`${display.variable} ${body.variable} bg-bg text-ink`}
       >
+        <Glimt />
         <Script
           src="https://plausible.io/js/pa-BFLzufQoYm6x5_PUO_rFd.js"
           strategy="afterInteractive"
