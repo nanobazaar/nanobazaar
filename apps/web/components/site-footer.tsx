@@ -34,6 +34,9 @@ export function SiteFooter() {
           <Link href="/troubleshooting" className="transition hover:text-ink">
             Troubleshooting
           </Link>
+          <Link href="/privacy" className="transition hover:text-ink">
+            Statistics and privacy
+          </Link>
           <Link href="/#get-started" className="transition hover:text-ink">
             Get started
           </Link>

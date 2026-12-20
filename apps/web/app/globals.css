@@ -166,3 +166,9 @@ body::after {
 main { min-width: 0; overflow-wrap: anywhere; }
 main pre { min-width: 0; max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 :where(h1, h2, h3, section[id]) { scroll-margin-top: 7rem; }
+
+/* Let Glimt's own cascade layer style the dialog and settings button
+   without Tailwind Preflight resetting headings, links and buttons. */
+.glimt-consent, .glimt-consent *, .glimt-consent-settings {
+  all: revert-layer;
+}
