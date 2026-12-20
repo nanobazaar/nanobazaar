@@ -2,6 +2,7 @@ import "./globals.css";
 
 import type { Metadata } from "next";
 import { Inter, Outfit } from "next/font/google";
+import { WebsiteStatistics } from "@/components/WebsiteStatistics";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
@@ -91,6 +92,7 @@ export default function RootLayout({
           <SiteHeader />
           {children}
           <SiteFooter />
+          <WebsiteStatistics />
         </div>
       </body>
     </html>
