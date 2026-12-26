@@ -6,7 +6,7 @@ import { pages } from "./glimt-pages";
 
 const origin = "https://nanobazaar.ai";
 const version = "2026-12-19.4";
-const component = "/glimt-consent-2f794a4b708c.js";
+const component = "/glimt-consent-78e41a5f1ec7.js";
 
 const english = {
   title: "Help us improve NanoBazaar",

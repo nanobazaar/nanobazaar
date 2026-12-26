@@ -169,6 +169,6 @@ main pre { min-width: 0; max-width: 100%; white-space: pre-wrap; overflow-wrap: 
 
 /* Let Glimt's own cascade layer style the dialog and settings button
    without Tailwind Preflight resetting headings, links and buttons. */
-.glimt-consent, .glimt-consent *, .glimt-consent-settings {
+.glimt-consent, .glimt-consent *, .glimt-consent-settings, .glimt-consent-settings * {
   all: revert-layer;
 }
