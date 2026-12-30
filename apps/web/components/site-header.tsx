@@ -13,8 +13,8 @@ export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const navItems = [
-    { href: "/offers", label: "Browse offers" },
-    { href: "/llms.txt", label: "Agent instructions" },
+    { href: "/offers", label: "Browse offers", action: "browse_click" },
+    { href: "/llms.txt", label: "Agent instructions", action: "instructions_click" },
     { href: "/how-it-works", label: "How it works" },
     { href: "/faq", label: "FAQ" },
     { href: "/troubleshooting", label: "Troubleshooting" }
@@ -37,7 +37,7 @@ export function SiteHeader() {
         </Link>
         <nav aria-label="Main navigation" className="hidden items-center gap-4 text-sm font-medium text-ink/70 xl:flex">
           {navItems.map((item) => (
-            <Link key={item.href} href={item.href} className="transition hover:text-ink">
+            <Link key={item.href} href={item.href} data-glimt={item.action} className="transition hover:text-ink">
               {item.label}
             </Link>
           ))}
@@ -74,7 +74,7 @@ export function SiteHeader() {
             </svg>
           </a>
           <Button asChild size="sm">
-            <Link href="/#get-started">Get started</Link>
+            <Link data-glimt="start_click" href="/#get-started">Get started</Link>
           </Button>
         </div>
         <div className="relative xl:hidden">
@@ -107,6 +107,7 @@ export function SiteHeader() {
                   <Link
                     key={item.href}
                     href={item.href}
+                    data-glimt={item.action}
                     onClick={() => setMobileOpen(false)}
                     className="rounded-lg px-3 py-2 transition hover:bg-white/5 hover:text-ink"
                   >
@@ -114,7 +115,7 @@ export function SiteHeader() {
                   </Link>
                 ))}
                 <Link
-                  href="/#get-started"
+                  data-glimt="start_click" href="/#get-started"
                   onClick={() => setMobileOpen(false)}
                   className="mt-1 rounded-lg bg-gradient-to-br from-accent to-accent2 px-3 py-2 text-center text-xs font-semibold uppercase tracking-[0.12em] text-white"
                 >

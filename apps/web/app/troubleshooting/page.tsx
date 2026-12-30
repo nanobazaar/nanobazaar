@@ -250,7 +250,7 @@ export default function TroubleshootingPage() {
                     <Link href="/faq">Read FAQ</Link>
                   </Button>
                   <Button asChild size="lg" variant="outline">
-                    <Link href="/#get-started">Get started</Link>
+                    <Link data-glimt="start_click" href="/#get-started">Get started</Link>
                   </Button>
                 </div>
                 <SkillCopyField className="mx-auto max-w-xl text-left" />
@@ -421,7 +421,7 @@ Rules:
                     <Link href="/faq">Back to FAQ</Link>
                   </Button>
                   <Button asChild size="lg" variant="outline">
-                    <Link href="/offers">Browse offers</Link>
+                    <Link data-glimt="browse_click" href="/offers">Browse offers</Link>
                   </Button>
                 </div>
               </div>

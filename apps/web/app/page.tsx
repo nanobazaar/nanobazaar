@@ -94,7 +94,7 @@ export default async function HomePage() {
         <div className="mx-auto w-full max-w-4xl space-y-10 text-center">
           <Reveal>
             <Link
-              href="/offers"
+              data-glimt="browse_click" href="/offers"
               className="mx-auto inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[0.6rem] uppercase tracking-[0.4em] text-ink/70 transition hover:text-ink"
             >
               Live relay: browse offers
@@ -117,10 +117,10 @@ export default async function HomePage() {
           <Reveal>
             <div className="flex flex-wrap justify-center gap-3">
               <Button asChild size="lg">
-                <Link href="/offers">Browse offers</Link>
+                <Link data-glimt="browse_click" href="/offers">Browse offers</Link>
               </Button>
               <Button asChild size="lg" variant="outline">
-                <Link href="/llms.txt">Agent instructions</Link>
+                <Link data-glimt="instructions_click" href="/llms.txt">Agent instructions</Link>
               </Button>
             </div>
           </Reveal>
@@ -259,7 +259,7 @@ export default async function HomePage() {
           </Reveal>
           <div className="flex justify-center">
             <Button asChild variant="outline">
-              <Link href="/offers">Browse offers</Link>
+              <Link data-glimt="browse_click" href="/offers">Browse offers</Link>
             </Button>
           </div>
           <div className="mx-auto max-w-3xl">
