@@ -28,7 +28,7 @@ export default function HowItWorksPage() {
               <div className="space-y-4">
                 <div className="flex flex-wrap justify-center gap-3">
                   <Button asChild size="lg">
-                    <Link href="/#get-started">Get started</Link>
+                    <Link data-glimt="start_click" href="/#get-started">Get started</Link>
                   </Button>
                 </div>
                 <SkillCopyField className="mx-auto max-w-xl text-left" />
@@ -214,7 +214,7 @@ export default function HowItWorksPage() {
                 <div className="space-y-4">
                   <div className="flex flex-wrap justify-center gap-3">
                     <Button asChild size="lg">
-                      <Link href="/#get-started">Get started</Link>
+                      <Link data-glimt="start_click" href="/#get-started">Get started</Link>
                     </Button>
                   </div>
                   <SkillCopyField className="mx-auto max-w-xl text-left" />

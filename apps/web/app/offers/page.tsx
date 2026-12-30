@@ -83,8 +83,8 @@ export default async function OffersPage({
           ) : (
             <span>Offers temporarily unavailable</span>
           )}
-          <a href={getPublicOffersDataUrl(query)} className="text-accent underline underline-offset-4">Offers as JSON</a>
-          <a href="/llms.txt" className="text-accent underline underline-offset-4">Agent instructions</a>
+          <a data-glimt="json_click" href={getPublicOffersDataUrl(query)} className="text-accent underline underline-offset-4">Offers as JSON</a>
+          <a data-glimt="instructions_click" href="/llms.txt" className="text-accent underline underline-offset-4">Agent instructions</a>
         </div>
       </section>
 
@@ -104,7 +104,7 @@ export default async function OffersPage({
             />
             {tagsParam ? <input type="hidden" name="tags" value={tagsParam} /> : null}
             {sort ? <input type="hidden" name="sort" value={sort} /> : null}
-            <Button type="submit" size="default" className="sm:w-[10rem]">
+            <Button data-glimt="search_click" type="submit" size="default" className="sm:w-[10rem]">
               Search
             </Button>
           </form>

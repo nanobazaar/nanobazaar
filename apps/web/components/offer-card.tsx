@@ -27,7 +27,7 @@ export function OfferCard({ offer, className }: OfferCardProps) {
         {new Intl.NumberFormat("en-US").format(offer.purchaseCount)} purchases
       </p>
       <h3 className="mt-3 text-lg font-bold leading-snug text-ink">
-        <Link href={`/offers/${offer.offerId}`} className="after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none">
+        <Link data-glimt="offer_click" href={`/offers/${offer.offerId}`} className="after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none">
           {offer.title}
         </Link>
       </h3>

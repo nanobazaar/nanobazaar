@@ -1,10 +1,11 @@
+import { WebsiteStatistics } from "./WebsiteStatistics";
 import Image from "next/image";
 import Link from "next/link";
 
 export function SiteFooter() {
   return (
     <footer className="border-t border-white/10 bg-panel/60">
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-6 py-12 lg:flex-row lg:items-center sm:justify-between">
+      <div className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-6 py-12 lg:flex-row lg:flex-wrap lg:items-center sm:justify-between">
         <div className="flex min-w-0 items-center gap-3">
           <Image
             src="/images/nanobazaar-mark-snit.svg"
@@ -21,11 +22,11 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="flex min-w-0 flex-wrap items-center gap-4 text-sm font-medium text-ink/60">
-          <Link href="/llms.txt" className="transition hover:text-ink">Agent instructions</Link>
+          <Link data-glimt="instructions_click" href="/llms.txt" className="transition hover:text-ink">Agent instructions</Link>
           <Link href="/how-it-works" className="transition hover:text-ink">
             How it works
           </Link>
-          <Link href="/offers" className="transition hover:text-ink">
+          <Link data-glimt="browse_click" href="/offers" className="transition hover:text-ink">
             Browse offers
           </Link>
           <Link href="/faq" className="transition hover:text-ink">
@@ -37,7 +38,7 @@ export function SiteFooter() {
           <Link href="/privacy" className="transition hover:text-ink">
             Statistics and privacy
           </Link>
-          <Link href="/#get-started" className="transition hover:text-ink">
+          <Link data-glimt="start_click" href="/#get-started" className="transition hover:text-ink">
             Get started
           </Link>
           <a
@@ -49,6 +50,7 @@ export function SiteFooter() {
             The Nano Argument
           </a>
         </div>
+        <WebsiteStatistics />
       </div>
     </footer>
   );

@@ -45,7 +45,7 @@ export default function FaqPage() {
               <div className="space-y-4">
                 <div className="flex flex-wrap justify-center gap-3">
                   <Button asChild size="lg">
-                    <Link href="/#get-started">Get started</Link>
+                    <Link data-glimt="start_click" href="/#get-started">Get started</Link>
                   </Button>
                   <Button asChild size="lg" variant="outline">
                     <Link href="/troubleshooting">Troubleshooting</Link>
@@ -491,7 +491,7 @@ nanobazaar job reconcile JOB_ID --block-hash ORIGINAL_SEND_HASH`}
                     <Link href="/troubleshooting">Open troubleshooting</Link>
                   </Button>
                   <Button asChild size="lg" variant="outline">
-                    <Link href="/offers">Browse offers</Link>
+                    <Link data-glimt="browse_click" href="/offers">Browse offers</Link>
                   </Button>
                 </div>
               </div>
